@@ -1,7 +1,6 @@
 # Image and Video Processing Lab
 
-This repository contains Deep Learning laboratory experiments implemented using **Python** and **Jupyter Notebooks (`.ipynb`)**. All notebooks are designed to run seamlessly on **Google Colab**.
-
+This repository contains Image and Video Processing laboratory experiments implemented using **Python** and **Jupyter Notebooks (`.ipynb`)**.
 ## Experiments
 
 ### [**Lab 1** - Basic image processing](./Lab1)
